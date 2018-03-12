@@ -35,9 +35,7 @@ When the reader has completed this Code Pattern, they will understand how to:
 
 # Flow
 
-![](docs/architecture.png)
-
-## Flow
+![](https://raw.githubusercontent.com/IBM/ios-mapkit-indoor-map/master/docs/architecture.png)
 
 1. The user opens the iOS application and can toggle the heatmap on or off. The user will also generate random data of events in the zones of the indoor map. This should update the colors of the heatmap.
 2. The iOS app sends requests to the backend through RESTful API.
