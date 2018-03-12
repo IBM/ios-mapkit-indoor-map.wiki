@@ -55,11 +55,7 @@ When the reader has completed this Code Pattern, they will understand how to:
 
 # Blog
 
-## Blog Title
-
-## Blog Author
-
-## Blog Content
+http://developer.ibm.com/code/?p=33034&preview=1&_ppp=ae00eea957
 
 
 # Links
