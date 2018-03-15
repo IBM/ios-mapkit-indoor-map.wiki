@@ -57,6 +57,9 @@ When the reader has completed this Code Pattern, they will understand how to:
 
 http://developer.ibm.com/code/?p=33034&preview=1&_ppp=ae00eea957
 
+# Video
+
+https://youtu.be/HJNzlc-LJ4U
 
 # Links
 
