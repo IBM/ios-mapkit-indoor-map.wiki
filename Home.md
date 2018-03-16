@@ -1,6 +1,6 @@
 # Short Name
 
-Create an Indoor Map with an iOS app
+Using MapKit to create a Dynamic Indoor Map
 
 # Short Description
 
